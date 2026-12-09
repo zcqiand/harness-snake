@@ -1,5 +1,7 @@
 # harness-snake
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 书《Harness 工程：Codex 智能游戏开发入门》（xr-know-022）配套仓——可上架 H5 小游戏贪吃蛇，ch20 批量换皮模板线。
 
 | 字段 | 值 |
