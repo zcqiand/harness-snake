@@ -1,34 +1,33 @@
 # harness-snake
 
-简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
-书《Harness 工程：Codex 智能游戏开发入门》（xr-know-022）配套仓——可上架 H5 小游戏贪吃蛇，ch20 批量换皮模板线。
+Companion repo for the book *Harness Engineering: Getting Started with Codex AI Game Development* (xr-know-022) — a publishable H5 mini-game Snake, the template line for the ch20 batch-reskinning pipeline.
 
-| 字段 | 值 |
+| Field | Value |
 |---|---|
-| 绑定章节 | ch8 游戏实现 / ch20 批量换皮生产（模板线） |
-| 技术栈 | TypeScript + React 19 + Tailwind 4 + Vite |
-| 测试 | vitest（无 Key 无网全绿） |
-| 状态 | 骨架（2026-11-18 建仓；核心玩法随 ch8 章节灌入） |
+| Bound chapters | ch8 Game implementation / ch20 Batch reskin production (template line) |
+| Tech stack | TypeScript + React 19 + Tailwind 4 + Vite |
+| Tests | vitest (all green with no API keys and no network) |
+| Status | Skeleton (repo created 2026-11-18; core gameplay to be poured in with the ch8 chapter) |
 
 ```bash
 npm install --registry=https://registry.npmmirror.com
 npm run dev && npm run build && npm test
 ```
 
-工程纪律见 [CLAUDE.md](CLAUDE.md)。
+See [CLAUDE.md](CLAUDE.md) for engineering discipline.
 
-## 配套书籍及章节映射
+## Companion Books and Chapter Mapping
 
-> 同一案例仓后续接入其他书籍时，在此节下新增书籍小节。
+> When this case repo is later adopted by other books, add a new book subsection under this section.
 
-### 书一《Harness 工程：Codex 智能游戏开发入门》
+### Book 1: *Harness Engineering: Getting Started with Codex AI Game Development*
 
-- 书稿定位：xr-know-022，第 8、20 章正文代码块挂本仓 `source=` 锚点
-- 配套版本：`v0.1.1-20261120`（registry 冻结 tag，代码以此为准）
+- Book: xr-know-022; code blocks in the body text of chapters 8 and 20 carry `source=` anchors bound to this repo
+- Companion version: `v0.1.1-20261120` (frozen tag in the registry; the code follows this tag)
 
-| 章 | 章题 | 对应源文件 |
+| Ch | Chapter title | Source files |
 | :--- | :--- | :--- |
-| 8 | 贪吃蛇游戏 | `src/lib/game.ts` + `src/lib/recorder.ts` + `src/ReplayPlayer.tsx` + `src/ReportCard.tsx` + `src/lib/history.ts` + `src/ScoreBook.tsx` + `src/App.tsx` + `src/BoardView.tsx` + `src/Hud.tsx` |
-| 20 | 批量换皮生产 | `src/config/skins.ts` + `src/App.tsx` |
-
+| 8 | Snake game | `src/lib/game.ts` + `src/lib/recorder.ts` + `src/ReplayPlayer.tsx` + `src/ReportCard.tsx` + `src/lib/history.ts` + `src/ScoreBook.tsx` + `src/App.tsx` + `src/BoardView.tsx` + `src/Hud.tsx` |
+| 20 | Batch reskin production | `src/config/skins.ts` + `src/App.tsx` |
