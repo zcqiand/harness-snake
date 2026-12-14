@@ -24,6 +24,7 @@ export default function ReportCard({ recording, skin, onReplay, onRestart }: Rep
 
   return (
     <div
+      data-fn="M02.F03.I01"
       className="w-full max-w-xs border-2 p-4"
       style={{ borderColor: skin.colors.hudAccent, color: skin.colors.hudAccent }}
     >

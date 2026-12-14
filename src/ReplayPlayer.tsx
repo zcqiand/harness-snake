@@ -68,6 +68,7 @@ export default function ReplayPlayer({ recording, skin, onClose }: ReplayPlayerP
 
   return (
     <div
+      data-fn="M02.F02.I01"
       className="absolute inset-0 flex flex-col gap-2 p-2"
       style={{ backgroundColor: skin.colors.bg, color: skin.colors.hudAccent }}
     >

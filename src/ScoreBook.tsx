@@ -35,6 +35,7 @@ export default function ScoreBook({ scores, skin, lastRun, onReplayLast, onClose
 
   return (
     <div
+      data-fn="M03.F02.I01"
       className="absolute inset-0 flex flex-col gap-2 p-3"
       style={{ backgroundColor: skin.colors.bg, color: skin.colors.hudAccent }}
     >

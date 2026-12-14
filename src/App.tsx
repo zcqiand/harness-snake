@@ -213,6 +213,7 @@ export default function App() {
 
   // 键盘：Arrow/WASD 经 handleDirInput；Space/P 暂停/恢复。
   // 回放/成绩册面板打开期间键盘不接局，但 dir/space 仍先 preventDefault——不吃浏览器默认滚动
+  // @entry M05.F04.I01 键盘输入入口（KEY_TO_DIR 键位表）；触屏主轴取向滑动同入口
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const dir = KEY_TO_DIR[e.key];
@@ -262,7 +263,7 @@ export default function App() {
   };
 
   const skinButtons = (
-    <div className="flex gap-2">
+    <div data-fn="M04.F02.I01" className="flex gap-2">
       {SKINS.map((s) => (
         <button
           key={s.id}
@@ -285,6 +286,7 @@ export default function App() {
 
   return (
     <main
+      data-fn="M05.F01.I01"
       className="mx-auto flex min-h-screen w-full max-w-md flex-col gap-3 p-4 select-none"
       style={{ backgroundColor: skin.colors.bg, color: skin.colors.hudAccent }}
     >

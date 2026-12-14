@@ -12,6 +12,7 @@ export default function Hud({ score, tick, skin, running }: HudProps) {
   const intervalMs = tickIntervalMs(skin, score);
   return (
     <div
+      data-fn="M05.F03.I01"
       className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-sm"
       style={{ color: skin.colors.hudAccent }}
     >

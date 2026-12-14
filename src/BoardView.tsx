@@ -38,6 +38,7 @@ export default function BoardView({ cells, food, skin }: BoardViewProps) {
 
   return (
     <div
+      data-fn="M05.F02.I01"
       aria-label="board"
       className="grid aspect-square w-full gap-px border"
       style={{

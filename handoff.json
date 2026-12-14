@@ -1,0 +1,187 @@
+{
+  "_schema": "code-suite-handoff v1",
+  "_note": "写书的事实底，非逐字引用源。book 引用该 tag 的终态文件(带 source=)；此清单供作者对账建造顺序。",
+  "project": "harness-snake",
+  "tag": "v0.1.1-20261120",
+  "stack": "react-ts",
+  "gate_proof": {
+    "tag": "v0.1.1-20261120",
+    "checked_at": "2026-11-20T06:52:22+00:00",
+    "verified": false,
+    "all_green": true,
+    "method": "operator-asserted"
+  },
+  "function_tree": [
+    {
+      "fn_id": "M01.F01.I01",
+      "name": "createInitialState 初始局态",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "name": "filterInput/turn 转向校验",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M01.F03.I01",
+      "name": "step 单 tick 推进",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "name": "recordTick/recordEvent 帧记录",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "name": "ReplayPlayer 回放面板",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "name": "ReportCard 结算卡",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "name": "history 层读写与守卫",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "name": "ScoreBook 成绩册",
+      "type": "标签页",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "name": "SKINS/tickIntervalMs 皮肤与速度",
+      "type": "接口",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "name": "换皮按钮组",
+      "type": "按钮",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "name": "App 对局主壳",
+      "type": "页面",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "name": "BoardView 棋盘视图",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "name": "Hud 记分条",
+      "type": "报表",
+      "status": "已上线"
+    },
+    {
+      "fn_id": "M05.F04.I01",
+      "name": "键盘/触屏输入入口",
+      "type": "按钮",
+      "status": "已上线"
+    }
+  ],
+  "trace": [],
+  "source_index": [
+    {
+      "fn_id": "M01.F01.I01",
+      "source_paths": [
+        "src\\lib\\game.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F02.I01",
+      "source_paths": [
+        "src\\lib\\game.ts"
+      ]
+    },
+    {
+      "fn_id": "M01.F03.I01",
+      "source_paths": [
+        "src\\lib\\game.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F01.I01",
+      "source_paths": [
+        "src\\lib\\recorder.ts"
+      ]
+    },
+    {
+      "fn_id": "M02.F02.I01",
+      "source_paths": [
+        "src\\ReplayPlayer.tsx"
+      ]
+    },
+    {
+      "fn_id": "M02.F03.I01",
+      "source_paths": [
+        "src\\ReportCard.tsx"
+      ]
+    },
+    {
+      "fn_id": "M03.F01.I01",
+      "source_paths": [
+        "src\\lib\\history.ts"
+      ]
+    },
+    {
+      "fn_id": "M03.F02.I01",
+      "source_paths": [
+        "src\\ScoreBook.tsx"
+      ]
+    },
+    {
+      "fn_id": "M04.F01.I01",
+      "source_paths": [
+        "src\\config\\skins.ts"
+      ]
+    },
+    {
+      "fn_id": "M04.F02.I01",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F01.I01",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F02.I01",
+      "source_paths": [
+        "src\\BoardView.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F03.I01",
+      "source_paths": [
+        "src\\Hud.tsx"
+      ]
+    },
+    {
+      "fn_id": "M05.F04.I01",
+      "source_paths": [
+        "src\\App.tsx"
+      ]
+    }
+  ]
+}
